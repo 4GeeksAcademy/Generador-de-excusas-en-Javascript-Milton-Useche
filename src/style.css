@@ -1,5 +1,15 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
 body{
+    
     background: white;
+
 }
+
+.centrar{
+
+    padding-top: 25%;
+}
+
+
+
